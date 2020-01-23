@@ -1,6 +1,6 @@
 Welcome to the FruitRobot wiki!
 
-Wiki sheet for task 3 19.1.2020 Written by: Ofir bador ID 302639281 && Elnatan Berenson ID 203641774
+Wiki sheet for task 3 23.1.2020 Written by: Ofir bador ID 302639281 && Elnatan Berenson ID 203641774
 General orientation: At last project [2] we build many classes in many packages – in dataStructure: 'Node' which realized 'node_data', 'Edge' which realized 'edge_data', 'DGraph' which realized 'graph'. In algorithms: 'Graph_Algo' which realized 'graph_algorithms' and NodeComperator which sort the nodes.  Finally- Graph_GUI which response to present draw of Graphs.                      (include their tests) 
 To build this project we used HashMap structure. The first is for Nodes, second for Edges and the third is for connect between nodes to edges.
 In the Node class: there are many nodes constructors (their data – key, weight and location), getter&&setter. 
